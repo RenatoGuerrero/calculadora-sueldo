@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi sueldo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+        <h1>Calculadora de sueldo</h1>
+
+        <label for="sueldo">¿Cuánto ganas al mes?</label>
+
+        <input 
+            type="number" 
+            id="sueldo" 
+            placeholder="Ej: 3718"
+        >
+        <label for="alquiler">Alquiler Mensual</label>
+        <input type="number" id="alquiler" placeholder="Ej: 1300">
+
+        <label for="alimentacion">Alimentación (%)</label>
+        <input type="number" id="alimentacion" value="35">
+
+        <label for="servicios">Servicios (%)</label>
+        <input type="number" id="servicios" value="20">
+
+        <label for="transporte">Transporte (%)</label>
+        <input type="number" id="transporte" value="5">
+        
+
+        <label for="ocio">Ocio (%)</label>
+        <input type="number" id="ocio" value="10">
+
+        <label for="ahorro">Ahorro (%)</label>
+        <input type="number" id="ahorro" value="20">
+
+        <label for="otros">Otros (%)</label>
+        <input type="number" id="otros" value="10">
+    
+
+        <button id="calcular">Calcular</button>
+
+        <section id="resultado">
+            
+        </section>
+    </main>
+    <section id="calculadoraCasa">
+<!---CALCULADORA PAPA-->
+    <h2>Calculadora viviendo con mi papá</h2>
+<div class="campo-sueldo-casa">
+    <label for="sueldoCasa">¿Cuánto ganas al mes?</label>
+    <input type="number" id="sueldoCasa" placeholder="Ej: 3718">
+</div>
+    <div class="columnas">
+
+        <div class="gastos-fijos">
+            <h3>Gastos fijos</h3>
+
+            <label for="casa">Aporte a casa</label>
+            <input type="number" id="casa">
+
+            <label for="internet">Internet</label>
+            <input type="number" id="internet">
+
+            <label for="celular">Celular</label>
+            <input type="number" id="celular">
+
+            <label for="suscripciones">Suscripciones</label>
+            <input type="number" id="suscripciones">
+
+            <label for="otrosFijos">Otros</label>
+            <input type="number" id="otrosFijos">
+        </div>
+
+        <div class="porcentajes">
+            <h3>Distribución</h3>
+
+            <label for="alimentacionCasa">Alimentación (%)</label>
+            <input type="number" id="alimentacionCasa" value="25">
+
+            <label for="transporteCasa">Transporte (%)</label>
+            <input type="number" id="transporteCasa" value="10">
+
+            <label for="ocioCasa">Ocio (%)</label>
+            <input type="number" id="ocioCasa" value="15">
+
+            <label for="ahorroCasa">Ahorro (%)</label>
+            <input type="number" id="ahorroCasa" value="40">
+
+            <label for="otrosCasa">Otros (%)</label>
+            <input type="number" id="otrosCasa" value="10">
+        </div>
+
+    </div>
+
+    <button id="calcularCasa">Calcular</button>
+
+    <section id="resultadoCasa"></section>
+
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>
